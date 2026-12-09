@@ -499,6 +499,7 @@ export const conference = {
           name: "Ankit Vijayvargiya",
           institute: "Dhirubhai Ambani University",
           image: "./assets/faculty/ankit-vijayvargiya.jpg",
+          infoLink: "https://www.daiict.ac.in/faculty/ankit-vijayvargiya",
         },
         {
           track: "Track 2",

@@ -32,3 +32,5 @@ src/data/conference.js
 ```
 
 When the professor provides final details, update this file first.
+
+Committee data is loaded through versioned JavaScript URLs, and deployed `/src/` files are cached as immutable. After changing committee data, increment the `?v=` value in the conference import at the top of `src/main.js` and the `main.js` script URL in `committees.html` so browsers load the update.
