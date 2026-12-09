@@ -508,6 +508,13 @@ export const conference = {
           infoLink: "https://sites.google.com/view/rahulmishracse/home",
         },
         {
+          track: "Track 2",
+          name: "Naveen Gehlot",
+          institute: "MIT MAHE Manipal",
+          image: "./assets/faculty/Naveen-Gehlot.png",
+          infoLink: "https://www.manipal.edu/faculty/naveen-gehlot",
+        },
+        {
           track: "Track 3",
           name: "Amit Ved",
           institute: "Marwadi University, Rajkot",
