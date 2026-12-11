@@ -22,8 +22,8 @@ export const conference = {
       src: "./assets/ieee-gujarat-section.png",
     },
     {
-      name: "Smart Energy Learning Center",
-      src: "./assets/smart-energy-learning-center.jpeg",
+      name: "BSES Yamuna Power Limited, Smart Energy Learning Center, and BSES Rajdhani Power Limited logos",
+      src: "./assets/smart-energy-learning-center.jpeg?v=selc-crop-20261211",
     },
   ],
   importantDates: [
