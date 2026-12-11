@@ -23,7 +23,7 @@ export const conference = {
     },
     {
       name: "BSES Yamuna Power Limited, Smart Energy Learning Center, and BSES Rajdhani Power Limited logos",
-      src: "./assets/smart-energy-learning-center.jpeg?v=selc-crop-20261211",
+      src: "./assets/smart-energy-learning-center.jpeg?v=selc-crop-20261211-1622",
     },
   ],
   importantDates: [
