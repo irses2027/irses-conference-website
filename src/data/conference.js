@@ -557,6 +557,13 @@ export const conference = {
           image: "./assets/faculty/rohit-dhiman.jpg",
           infoLink: "https://www.linkedin.com/in/rohitdhiman5/",
         },
+        {
+          track: "Track 5",
+          name: "Dr. Neeraj Sharma",
+          institute: "BIT Mesra",
+          image: "./assets/faculty/neeraj-sharma.png",
+          infoLink: "https://bitmesra.ac.in/Show_profile/484B4D594B454349776256496C35744D4F6C635267513D3D",
+        },
       ],
     },
     {
